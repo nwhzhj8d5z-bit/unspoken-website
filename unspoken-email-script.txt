@@ -64,7 +64,7 @@ function sendWelcome_(email) {
     + '<p>Whenever we publish something new, it will land right here in your inbox.</p>'
     + '<p><a href="' + SITE_URL + '" style="display:inline-block;background:#111111;color:#FAFAFA;padding:12px 22px;text-decoration:none;font-family:Arial,sans-serif;">Read the latest</a></p>'
     + '<p style="font-style:italic;">You\'ll relate to this.</p>';
-  MailApp.sendEmail({ to: email, subject: "You're in. Welcome to Unspoken", htmlBody: shell_(inner, email), name: "Unspoken" });
+  MailApp.sendEmail({ to: email, subject: "You're in. Welcome to Unspoken", htmlBody: shell_(inner, email), name: "Unspoken", replyTo: "unspoken.magazine@outlook.com" });
 }
 
 function articleEmail_(a, email) {
@@ -105,7 +105,7 @@ function sendArticle_(a, onlyMe) {
   var list = onlyMe ? [Session.getEffectiveUser().getEmail()] : activeSubscribers_();
   if (list.length > MailApp.getRemainingDailyQuota()) return -1;
   list.forEach(function (email) {
-    MailApp.sendEmail({ to: email, subject: "New on Unspoken: " + a.title, htmlBody: articleEmail_(a, email), name: "Unspoken" });
+    MailApp.sendEmail({ to: email, subject: "New on Unspoken: " + a.title, htmlBody: articleEmail_(a, email), name: "Unspoken", replyTo: "unspoken.magazine@outlook.com" });
   });
   return list.length;
 }
