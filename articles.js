@@ -8,7 +8,7 @@ var ARTICLES = [
     "tagColor": "purple",
     "teaser": "On perfection, expectations, and the lives we postpone while waiting for the perfect moment to begin.",
     "quote": "Perfection is not an objective destination. It is a moving target.",
-    "image": "cover-the-waiting-room.jpg",
+    "image": "waiting-room-new.jpg",
     "imageAlt": "The cover image for The Waiting Room."
   },
   {
