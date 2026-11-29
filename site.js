@@ -1,9 +1,5 @@
 (function () {
   var PILLARS = ["Work & Money", "Time & Milestones", "Mind & Self", "Being Taken Seriously"];
-  var PLACEHOLDERS = [
-    { title: "They stopped listening", tag: "Being Taken Seriously", tagColor: "black" }
-  ];
-
   function esc(s) {
     return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
@@ -22,13 +18,6 @@
       '<p class="cat-tag ' + catClass(a.tagColor) + '">' + esc(a.tag) + '</p>' +
       '<p class="article-card-title">' + esc(a.title) + '</p>' +
       '<p class="article-date">By ' + esc(a.author) + '</p></a>';
-  }
-
-  function placeholder(p) {
-    return '<div class="article-card">' + thumb(p) +
-      '<p class="cat-tag ' + catClass(p.tagColor) + '">' + esc(p.tag) + '</p>' +
-      '<p class="article-card-title">' + esc(p.title) + '</p>' +
-      '<p class="article-date">Coming soon</p></div>';
   }
 
   function featured(a) {
@@ -56,10 +45,9 @@
     var g = document.getElementById("more-grid");
     if (!f || !g || !ARTICLES.length) return;
     f.innerHTML = featured(ARTICLES[0]);
-    var more = ARTICLES.slice(1, 4).map(card);
-    var i = 0;
-    while (more.length < 3 && i < PLACEHOLDERS.length) { more.push(placeholder(PLACEHOLDERS[i++])); }
-    g.innerHTML = more.join("");
+    // Show the three published articles oldest-to-newest in More Articles.
+    // The newest article remains featured above.
+    g.innerHTML = ARTICLES.slice(0, 3).slice().reverse().map(card).join("");
   }
 
   function renderArchive() {
