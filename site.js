@@ -1,7 +1,6 @@
 (function () {
   var PILLARS = ["Work & Money", "Time & Milestones", "Mind & Self", "Being Taken Seriously"];
   var PLACEHOLDERS = [
-    { title: "The waiting room", tag: "Time & Milestones", tagColor: "purple" },
     { title: "They stopped listening", tag: "Being Taken Seriously", tagColor: "black" }
   ];
 
