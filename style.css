@@ -156,6 +156,6 @@ section{padding:48px 40px;border-bottom:1px solid var(--line);}
 
 /* FEATURED QUOTE BOX COLORS + SMALL BITS */
 .quote-box.green{background:var(--green);}
-.quote-box.purple{background:var(--purple);}
+.quote-box.purple{background:var(--black);}
 .featured-by{font-size:13px;color:#999;margin:0 0 14px;}
 .empty-note{color:var(--grey);font-size:14px;}
