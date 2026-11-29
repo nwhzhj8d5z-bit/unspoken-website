@@ -1,5 +1,17 @@
 var ARTICLES = [
   {
+    "slug": "the-waiting-room",
+    "url": "article-the-waiting-room.html",
+    "title": "The Waiting Room",
+    "author": "Mariam Eltelemy",
+    "tag": "Time & Milestones",
+    "tagColor": "purple",
+    "teaser": "On perfection, expectations, and the lives we postpone while waiting for the perfect moment to begin.",
+    "quote": "Perfection is not an objective destination. It is a moving target.",
+    "image": "cover-the-waiting-room.jpg",
+    "imageAlt": "The cover image for The Waiting Room."
+  },
+  {
     "slug": "when-lights-are-on",
     "url": "article-when-lights-are-on.html",
     "title": "When Lights Are On, But Nobody's Home",
