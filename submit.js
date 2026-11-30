@@ -5,7 +5,7 @@ function submitStory(event, form) {
   var message = document.getElementById("submission-message");
   var fileInput = form.elements.attachment;
   var file = fileInput && fileInput.files ? fileInput.files[0] : null;
-  var allowed = /\\.(pdf|doc|docx|odt|rtf|txt)$/i;
+  var allowed = /\.(pdf|doc|docx|odt|rtf|txt)$/i;
   var maxSize = 10 * 1024 * 1024;
 
   if (file && !allowed.test(file.name)) {
