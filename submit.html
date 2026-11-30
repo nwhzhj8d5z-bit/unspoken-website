@@ -28,12 +28,12 @@
   <div class="submit-wrap">
     <h1>Submit your story</h1>
     <p>Unspoken runs on honesty, not polish. If you've got something to say about work, money, identity, or anything else our generation lives and doesn't talk about — we want to hear it. Serious tone, real specifics, no listicles.</p>
-    <form onsubmit="event.preventDefault();alert('Thanks — this is a demo form. Connect it to your email or a Google Form when you go live.');">
-      <div class="form-group"><label for="s-name">Name</label><input id="s-name" type="text" required></div>
-      <div class="form-group"><label for="s-email">Email</label><input id="s-email" type="email" required></div>
+    <form id="submission-form" onsubmit="return submitStory(event, this)">
+      <div class="form-group"><label for="s-name">Name</label><input id="s-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="form-group"><label for="s-email">Email address</label><input id="s-email" name="email" type="email" autocomplete="email" required></div>
       <div class="form-group">
         <label for="s-topic">Topic / Pillar</label>
-        <select id="s-topic">
+        <select id="s-topic" name="topic" required>
           <option>Work &amp; Money</option>
           <option>Time &amp; Milestones</option>
           <option>Mind &amp; Self</option>
@@ -41,8 +41,10 @@
           <option>Something else</option>
         </select>
       </div>
-      <div class="form-group"><label for="s-pitch">Your pitch or draft</label><textarea id="s-pitch" required></textarea></div>
-      <button class="submit-btn" type="submit">Submit</button>
+      <div class="form-group"><label for="s-bio">Short author bio (optional)</label><textarea id="s-bio" name="bio" rows="3"></textarea></div>
+      <div class="form-group"><label for="s-pitch">Your pitch or draft</label><textarea id="s-pitch" name="pitch" required></textarea></div>
+      <button class="submit-btn" type="submit">Submit your work</button>
+      <p id="submission-message" role="status" aria-live="polite" style="display:none;margin-top:16px;"></p>
     </form>
   </div>
 </section>
@@ -59,5 +61,5 @@
   </div>
 </footer>
 
-</body>
+<script src="submit.js"></script>\n</body>
 </html>
