@@ -8,7 +8,7 @@
   var count = document.getElementById("letter-count");
   var status = document.getElementById("letterbox-status");
   var button = form.querySelector('button[type="submit"]');
-  var endpoint = "https://script.google.com/macros/s/AKfycbwSlNTSc2c1EM5B4yq7FhyDA5wM02H26aMuGpYX0CtcyJXUHe_sKF5Fya_u4Hvmg5NJrQ/exec";
+  var endpoint = "https://script.google.com/macros/s/AKfycbwSlNTSC2c1EM5B4yq7FhyDA5wM02H26aMuGpYX0CtcyJXUHe_sKF5Fya_u4Hvmg5NJrQ/exec";
   var timezone = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
 
   function localTomorrow() {
@@ -62,9 +62,10 @@
       form.reset();
       dateInput.min = localTomorrow();
       count.textContent = "0";
-      status.textContent = "Your letter has been sent for scheduling. Check your inbox for a confirmation email.";
+      status.textContent = "Your request has been sent. Please check your inbox for the confirmation email before considering your letter scheduled.";
       status.className = "letterbox-status is-success";
-      button.querySelector("span").textContent = "Letter sealed";
+      button.disabled = false;
+      button.querySelector("span").textContent = "Seal my letter";
     }).catch(function () {
       status.textContent = "We couldn't send your letter. Please check your connection and try again.";
       status.className = "letterbox-status is-error";
