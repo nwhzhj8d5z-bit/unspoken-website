@@ -920,3 +920,30 @@ section:not(.hero):not(.subscribe-block)::after{
   .december-link{transition:none;}
   .december-link:hover{transform:none;}
 }
+
+
+/* ===== DECEMBER HUB CONTRAST FIX ===== */
+/* The general content-panel selector was overriding the seasonal hub background. */
+section.december-hub.december-hub{
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.14),transparent 55%),
+    linear-gradient(125deg,#214d36 0%,#123b29 58%,#79182d 100%) !important;
+  background-image:
+    radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.14),transparent 55%),
+    linear-gradient(125deg,#214d36 0%,#123b29 58%,#79182d 100%) !important;
+  color:#fffdfb !important;
+}
+section.december-hub.december-hub .section-label{color:#f6dfe4 !important;}
+section.december-hub.december-hub h2,
+section.december-hub.december-hub .december-intro,
+section.december-hub.december-hub .december-link,
+section.december-hub.december-hub .december-link strong,
+section.december-hub.december-hub .december-link span{color:#fffdfb !important;}
+section.december-hub.december-hub .december-link{
+  background:rgba(255,255,255,.09) !important;
+  border-color:rgba(255,255,255,.72) !important;
+}
+section.december-hub.december-hub .december-link:hover{
+  background:rgba(255,255,255,.18) !important;
+  border-color:#fff !important;
+}
