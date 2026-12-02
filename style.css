@@ -357,3 +357,105 @@ section::before{
   .article-block::after,.quote-box::after,.featured-img::after,
   .subscribe-btn,.sub-form button,.submit-btn,.logo::after{animation:none!important;}
 }
+
+
+/* ===== CHRISTMAS MAGIC: MORE DECOR, LESS TEXT MOVEMENT ===== */
+/* Keep the hero headline still and easy to read. */
+.hero h1{
+  animation:none!important;
+  background:none!important;
+  -webkit-background-clip:initial!important;
+  background-clip:initial!important;
+  -webkit-text-fill-color:#fff!important;
+  color:#fff!important;
+}
+
+/* Rich evergreen garland with silver and red ornaments. */
+.nav{
+  border-image:linear-gradient(90deg,#aeb5c0,#8f1429,#d9dce2,#174b35,#d9dce2,#8f1429) 1;
+}
+.nav::after{
+  content:"";
+  position:absolute;left:0;right:0;bottom:-7px;height:13px;
+  background:
+    radial-gradient(ellipse at 5% 0%,#d9dce2 0 3px,transparent 4px),
+    radial-gradient(ellipse at 15% 0%,#a51c35 0 4px,transparent 5px),
+    radial-gradient(ellipse at 25% 0%,#fff 0 3px,transparent 4px),
+    radial-gradient(ellipse at 35% 0%,#d9dce2 0 4px,transparent 5px),
+    radial-gradient(ellipse at 45% 0%,#a51c35 0 4px,transparent 5px),
+    radial-gradient(ellipse at 55% 0%,#fff 0 3px,transparent 4px),
+    radial-gradient(ellipse at 65% 0%,#d9dce2 0 4px,transparent 5px),
+    radial-gradient(ellipse at 75% 0%,#a51c35 0 4px,transparent 5px),
+    radial-gradient(ellipse at 85% 0%,#fff 0 3px,transparent 4px),
+    radial-gradient(ellipse at 95% 0%,#d9dce2 0 4px,transparent 5px);
+  pointer-events:none;filter:drop-shadow(0 1px 4px rgba(255,255,255,.7));
+}
+
+/* Tiny baubles and stars sprinkled through each pale content panel. */
+section:not(.hero):not(.subscribe-block)::before{
+  content:"✦  ❄  ✧";
+  position:absolute;left:18px;top:12px;
+  color:#aeb5c0;font-size:13px;letter-spacing:7px;
+  text-shadow:0 0 5px #fff,0 0 12px #c7d3e8;
+  animation:star-pop 2.8s ease-in-out infinite alternate;
+  pointer-events:none;
+}
+section:not(.hero):not(.subscribe-block)::after{
+  content:"";
+  position:absolute;right:18px;top:13px;width:54px;height:30px;
+  background:
+    radial-gradient(circle at 12px 12px,#bfc5d0 0 4px,rgba(255,255,255,.9) 5px,transparent 7px),
+    radial-gradient(circle at 31px 9px,#a51c35 0 5px,rgba(255,255,255,.9) 6px,transparent 8px),
+    radial-gradient(circle at 47px 18px,#d9dce2 0 4px,rgba(255,255,255,.9) 5px,transparent 7px);
+  filter:drop-shadow(0 0 5px rgba(255,255,255,.9));
+  animation:ornament-glow 2.5s ease-in-out infinite alternate;
+  pointer-events:none;
+}
+.hero{
+  border-radius:3px;
+  box-shadow:0 0 0 3px rgba(217,220,226,.35),0 0 22px rgba(217,220,226,.35),0 8px 28px rgba(0,0,0,.24);
+}
+.hero-inner{position:relative;z-index:1;}
+.hero-inner::before,.hero-inner::after{
+  content:"❄";
+  position:absolute;color:#e6e9ef;font-size:clamp(20px,4vw,38px);
+  text-shadow:0 0 8px #fff,0 0 18px #d9dce2;
+  animation:star-pop 2.4s ease-in-out infinite alternate;
+  pointer-events:none;
+}
+.hero-inner::before{left:-9%;top:8%;}
+.hero-inner::after{right:-9%;bottom:0;}
+.article-card,.featured-grid,.featured-img{position:relative;}
+.article-card::before{
+  content:"✧";position:absolute;right:7px;top:7px;z-index:2;
+  color:white;font-size:18px;text-shadow:0 0 5px #fff,0 0 12px #d9dce2;
+  pointer-events:none;animation:star-pop 1.9s ease-in-out infinite alternate;
+}
+.quote-box{box-shadow:inset 0 0 0 2px rgba(217,220,226,.65),inset 0 0 35px rgba(255,255,255,.12),0 0 15px rgba(217,220,226,.28);}
+.subscribe-block{
+  box-shadow:inset 0 0 0 2px rgba(217,220,226,.7),0 0 20px rgba(217,220,226,.28);
+}
+.site-footer{position:relative;overflow:hidden;}
+.site-footer::before{
+  content:"✧  ❄  ✦  ❄  ✧  ❄  ✦  ❄  ✧";
+  display:block;position:absolute;left:0;right:0;top:5px;
+  text-align:center;color:#d9dce2;letter-spacing:clamp(6px,2vw,20px);
+  font-size:12px;text-shadow:0 0 6px #fff,0 0 13px #c7d3e8;
+  animation:starfield-twinkle 2.8s ease-in-out infinite;
+  pointer-events:none;
+}
+@keyframes ornament-glow{
+  from{opacity:.72;filter:brightness(.9) drop-shadow(0 0 2px #fff);}
+  to{opacity:1;filter:brightness(1.35) drop-shadow(0 0 8px #fff);}
+}
+@media (max-width:720px){
+  .hero-inner::before{left:0;top:-28px;}
+  .hero-inner::after{right:0;bottom:-28px;}
+  section:not(.hero):not(.subscribe-block)::after{right:10px;top:10px;transform:scale(.8);transform-origin:top right;}
+}
+@media (prefers-reduced-motion:reduce){
+  section:not(.hero):not(.subscribe-block)::before,
+  section:not(.hero):not(.subscribe-block)::after,
+  .hero-inner::before,.hero-inner::after,.article-card::before,
+  .site-footer::before{animation:none!important;}
+}
