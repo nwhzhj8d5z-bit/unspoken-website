@@ -577,3 +577,65 @@ section:not(.hero):not(.subscribe-block){
   .hero-inner::before,section:not(.hero):not(.subscribe-block)::after,
   .article-block::before{animation:none!important;}
 }
+
+
+/* ===== READABILITY & HERO TREE POSITION FIX ===== */
+/* Lift the page out of near-black while keeping the festive evergreen mood. */
+html,body{background-color:#315f48;}
+body{
+  background-image:
+    radial-gradient(circle at 8% 18%,rgba(255,255,255,.9) 0 1px,transparent 2px),
+    radial-gradient(circle at 82% 28%,rgba(231,237,244,.75) 0 1px,transparent 2px),
+    radial-gradient(circle at 34% 76%,rgba(255,255,255,.7) 0 1px,transparent 2px),
+    radial-gradient(circle at 92% 88%,rgba(231,237,244,.75) 0 1px,transparent 2px);
+}
+.nav{
+  background:linear-gradient(105deg,#174b35,#286447 52%,#174b35);
+}
+.nav-links{color:#fff;}
+.nav-links a{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.25);}
+section{
+  background:linear-gradient(145deg,#fff 0%,#fbfaf8 58%,#f3f1ee 100%);
+  color:#171717;
+}
+.section-label{color:#8f1830;}
+.featured-title,.article-card-title,.article-page-title,
+.about-wrap h1,.submit-wrap h1{color:#17251d;}
+.featured-desc,.about-wrap p,.submit-wrap > p,
+.article-body,.article-body p{color:#292929;}
+.article-date,.byline{color:#666;}
+/* Keep the tree as a side ornament, never over the headline or eyebrow. */
+.hero{background:
+  radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.2),transparent 55%),
+  linear-gradient(135deg,#b32640 0%,#8f1830 48%,#1b6041 100%);
+}
+.hero-inner{position:relative;z-index:1;padding:10px 82px;}
+.hero-inner::before{
+  left:12px;top:50%;transform:translateY(-50%);
+  width:54px;height:82px;opacity:.38;z-index:0;
+  filter:drop-shadow(0 0 7px rgba(255,255,255,.35));
+  animation:none;
+}
+.hero-inner::after{
+  right:14px;bottom:auto;top:50%;transform:translateY(-50%);
+  z-index:0;opacity:.65;
+}
+.hero-inner > *{position:relative;z-index:2;}
+.hero .eyebrow,.hero h1,.hero p{position:relative;z-index:2;}
+/* Improve contrast on the green areas without flattening the holiday palette. */
+.related-block{background:linear-gradient(130deg,#1b6041,#174b35);}
+.subscribe-block{background:
+  radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.18),transparent 52%),
+  repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 8px),
+  linear-gradient(130deg,#1b6041,#123d2b 58%,#8f1830);
+}
+.subscribe-block h2,.subscribe-block .sub{color:#fff;}
+.site-footer{background:
+  radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.15),transparent 60%),
+  linear-gradient(110deg,#174b35,#8f1830 52%,#174b35);
+}
+@media (max-width:720px){
+  .hero-inner{padding:28px 20px;}
+  .hero-inner::before{left:8px;top:6px;transform:none;width:30px;height:46px;opacity:.25;}
+  .hero-inner::after{right:8px;top:auto;bottom:4px;transform:none;font-size:24px;opacity:.5;}
+}
