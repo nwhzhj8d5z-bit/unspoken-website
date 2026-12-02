@@ -150,7 +150,7 @@ function sendTestToMe() {
   var latest = getLatestArticle_();
   if (latest) sendArticle_(latest, true);
 }
-\n\n
+
 /* ---------- Private Christmas Letter Box ---------- */
 function letterBoxSheet_() {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
