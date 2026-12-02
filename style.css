@@ -1110,3 +1110,34 @@ section.december-hub.december-hub .december-link:hover{
   .letterbox-form-heading h2{font-size:30px;}
 }
 @media(prefers-reduced-motion:reduce){.letterbox-send{transition:none;}}
+
+
+/* ===== DECEMBER FEATURE STRIP ABOVE MAIN NAV ===== */
+.december-quicklinks{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:10px;
+  max-width:1120px;
+  margin:26px auto 18px;
+  padding:0 24px;
+}
+.december-quicklinks .december-link{
+  min-height:88px;
+  padding:14px 12px;
+  border-color:rgba(225,230,238,.78);
+  background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.055));
+  text-align:center;
+}
+.december-quicklinks .december-link strong{font-size:16px;}
+.december-quicklinks .december-link span{font-size:9px;letter-spacing:1.3px;}
+.december-quicklinks .december-link:hover{background:rgba(255,255,255,.19);}
+@media(max-width:800px){
+  .december-quicklinks{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:20px auto 14px;padding:0 14px;}
+  .december-quicklinks .december-link{min-height:82px;}
+}
+@media(max-width:420px){
+  .december-quicklinks{padding:0 9px;gap:7px;}
+  .december-quicklinks .december-link{padding:12px 8px;}
+  .december-quicklinks .december-link strong{font-size:14px;}
+  .december-quicklinks .december-link span{font-size:8px;letter-spacing:1px;}
+}
