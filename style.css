@@ -793,3 +793,24 @@ section:not(.hero):not(.subscribe-block)::after{
 @media (prefers-reduced-motion:reduce){
   .hero-inner::before,.hero-inner::after{animation:none!important;}
 }
+
+
+/* ===== HERO CLEAN-UP: REMOVE THE SIDE TREE ===== */
+/* Keep the Christmas treatment across the site, but give the top banner room. */
+.hero-inner{
+  padding:28px 30px!important;
+  min-height:0!important;
+  background-image:none!important;
+}
+.hero-inner::before,
+.hero-inner::after{
+  content:none!important;
+  display:none!important;
+}
+.hero::before,
+.hero::after{
+  opacity:.55;
+}
+@media (max-width:720px){
+  .hero-inner{padding:28px 20px!important;min-height:0!important;}
+}
