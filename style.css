@@ -1033,3 +1033,11 @@ section.december-hub.december-hub .december-link:hover{
 .december-cover .cover-kicker{letter-spacing:2.4px;}
 .december-cover .cover-year{font-size:7px;letter-spacing:2px;}
 
+
+
+/* ===== DECEMBER ART DIRECTION: REMOVE REPETITIVE SECTION ORNAMENTS ===== */
+/* Keep the seasonal details concentrated in the navigation, lights and cover. */
+section:not(.hero):not(.subscribe-block)::after{
+  content:none !important;
+  display:none !important;
+}
