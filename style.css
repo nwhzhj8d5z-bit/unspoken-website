@@ -461,55 +461,119 @@ section:not(.hero):not(.subscribe-block)::after{
 }
 
 
-/* ===== RECOGNISABLE CHRISTMAS DECORATIONS ===== */
-/* Bring in the actual Christmas cast: trees, candy canes, Santa and gingerbread. */
-.logo .name::before{
-  content:"🎅 ";font-family:var(--sans);font-size:12px;letter-spacing:0;
-  vertical-align:2px;
+/* ===== CHRISTMAS COUTURE: ORNAMENTS, GARLAND & CRYSTAL LIGHT ===== */
+/* No emoji stickers. The decorations are drawn from CSS and layered light. */
+.nav{
+  background:
+    radial-gradient(ellipse at 12% 0%,rgba(255,255,255,.13),transparent 35%),
+    linear-gradient(105deg,#071f17,#174b35 48%,#071f17);
+  border-bottom:0;
+  box-shadow:0 5px 22px rgba(0,0,0,.32),inset 0 -1px rgba(235,239,245,.65);
 }
-.nav-links::after{
-  content:"🎄  ✨  🍬";display:block;align-self:center;
-  font-size:17px;letter-spacing:3px;white-space:nowrap;
-  filter:drop-shadow(0 0 5px rgba(255,255,255,.6));
+.nav::after{
+  content:"";
+  height:25px;bottom:-14px;
+  background:
+    radial-gradient(ellipse at 5% 0%,#dce1e9 0 2px,transparent 3px),
+    radial-gradient(ellipse at 15% 0%,#a51c35 0 4px,transparent 5px),
+    radial-gradient(ellipse at 25% 0%,#f8f8fb 0 2px,transparent 3px),
+    radial-gradient(ellipse at 35% 0%,#a51c35 0 4px,transparent 5px),
+    radial-gradient(ellipse at 45% 0%,#dce1e9 0 3px,transparent 4px),
+    radial-gradient(ellipse at 55% 0%,#a51c35 0 4px,transparent 5px),
+    radial-gradient(ellipse at 65% 0%,#f8f8fb 0 2px,transparent 3px),
+    radial-gradient(ellipse at 75% 0%,#a51c35 0 4px,transparent 5px),
+    radial-gradient(ellipse at 85% 0%,#dce1e9 0 3px,transparent 4px),
+    radial-gradient(ellipse at 95% 0%,#a51c35 0 4px,transparent 5px);
+  filter:drop-shadow(0 0 5px rgba(255,255,255,.8));
 }
-.hero .eyebrow::before{
-  content:"🎄  ";font-size:18px;letter-spacing:0;vertical-align:-2px;
+/* A theatrical Christmas tree silhouette, built from layered evergreen tiers. */
+.hero{
+  background:
+    radial-gradient(ellipse at 50% 100%,rgba(255,255,255,.14),transparent 48%),
+    radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.16),transparent 55%),
+    linear-gradient(135deg,#9f1830 0%,#741326 45%,#0d3828 100%);
 }
-.hero .eyebrow::after{
-  content:"  🍬";font-size:18px;letter-spacing:0;vertical-align:-2px;
+.hero-inner::before{
+  content:"";
+  left:3%;top:12%;width:76px;height:112px;
+  background:
+    radial-gradient(circle at 50% 25%,#fff 0 1px,transparent 3px),
+    radial-gradient(circle at 35% 48%,#d9dce2 0 2px,transparent 4px),
+    radial-gradient(circle at 65% 66%,#c51f3a 0 3px,transparent 5px),
+    linear-gradient(135deg,rgba(255,255,255,.3),transparent 45%),
+    #12452f;
+  clip-path:polygon(50% 0,62% 22%,57% 22%,76% 48%,68% 48%,91% 78%,60% 78%,60% 100%,40% 100%,40% 78%,9% 78%,32% 48%,24% 48%,43% 22%,38% 22%);
+  filter:drop-shadow(0 0 9px rgba(255,255,255,.6));
+  animation:ornament-glow 3s ease-in-out infinite alternate;
 }
-.featured-grid .quote-box::before{
-  content:"🍪";position:absolute;top:12px;left:14px;
-  font-size:25px;z-index:2;filter:drop-shadow(0 0 6px rgba(255,255,255,.65));
+.hero-inner::after{
+  content:"✦";
+  right:4%;bottom:10%;left:auto;top:auto;
+  color:#f2f3f7;font-size:42px;
+  text-shadow:0 0 8px #fff,0 0 18px #d9dce2,0 0 30px #fff;
 }
-.article-card .article-card-title::before{
-  content:"🎁 ";font-family:var(--sans);font-size:13px;
-  font-style:normal;vertical-align:1px;
+/* Hanging baubles, metallic caps and delicate strings on each content panel. */
+section:not(.hero):not(.subscribe-block)::after{
+  width:86px;height:48px;right:20px;top:0;
+  background:
+    linear-gradient(#aeb5c0,#aeb5c0) 15px 0/1px 10px no-repeat,
+    linear-gradient(#aeb5c0,#aeb5c0) 43px 0/1px 13px no-repeat,
+    linear-gradient(#aeb5c0,#aeb5c0) 70px 0/1px 8px no-repeat,
+    radial-gradient(circle at 15px 20px,#f8f9fc 0 7px,#b9c0cc 8px,#707987 10px,transparent 11px),
+    radial-gradient(circle at 43px 25px,#b8203a 0 8px,#781326 10px,transparent 11px),
+    radial-gradient(circle at 70px 18px,#e9edf3 0 6px,#9da5b2 8px,transparent 9px);
+  filter:drop-shadow(0 3px 4px rgba(0,0,0,.18));
+  animation:ornament-glow 3.2s ease-in-out infinite alternate;
 }
-.filter-tabs::after{
-  content:"🎄  ⭐  🎄  ⭐  🎄";display:block;width:100%;
-  text-align:center;font-size:20px;letter-spacing:8px;
-  padding:5px 0 0;filter:drop-shadow(0 0 6px rgba(255,255,255,.75));
+/* A fine silver garland across the top of pale panels. */
+section:not(.hero):not(.subscribe-block){
+  background-image:
+    radial-gradient(ellipse at 4% 0%,rgba(255,255,255,.95),transparent 22%),
+    linear-gradient(90deg,transparent,#c4cad4 18%,#fff 35%,#9ea7b5 52%,#fff 70%,transparent 92%);
+  background-size:100% 100%,100% 2px;
+  background-repeat:no-repeat;
+  background-position:top left,top left;
 }
-.subscribe-block h2::before{content:"🎁  ";font-size:20px;}
-.subscribe-block h2::after{content:"  🦌";font-size:20px;}
-.site-footer .mini-logo::after{
-  content:"  🍪  🎄  ❄";font-family:var(--sans);
-  font-size:15px;letter-spacing:2px;
+/* Article image corners get a little silver starburst, not a sticker. */
+.article-block::before{
+  content:"✧";
+  position:absolute;z-index:4;right:12px;top:10px;
+  color:#fff;font-size:24px;line-height:1;
+  text-shadow:0 0 5px #fff,0 0 12px #d9dce2,0 0 22px #fff;
+  animation:star-pop 1.8s ease-in-out infinite alternate;
+  pointer-events:none;
 }
-.section-label::after{
-  content:"  ✦  ❄  ✦";color:#aeb5c0;
-  font-size:13px;letter-spacing:4px;text-shadow:0 0 7px #fff;
+/* Layered red velvet bows as abstract ribbon details. */
+.logo::after{
+  content:"✧";right:-12px;top:-12px;
+  color:#fff;font-size:19px;
 }
-.article-page-title::before{
-  content:"🎄 ";font-family:var(--sans);font-size:18px;
-  font-style:normal;vertical-align:3px;
+.subscribe-block{
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.16),transparent 52%),
+    repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 2px,transparent 2px 8px),
+    linear-gradient(130deg,#123d2b,#09291e 58%,#741326);
+  border-top:1px solid rgba(235,239,245,.8);
+  border-bottom:1px solid rgba(235,239,245,.8);
 }
-.pull-quote::before{content:"❄  ";color:var(--xmas-red);font-size:18px;}
-.pull-quote::after{content:"  ❄";color:var(--xmas-red);font-size:18px;}
+.subscribe-block h2::before,.subscribe-block h2::after{
+  content:"✦";display:inline-block;color:#d9dce2;
+  font-size:19px;padding:0 12px;
+  text-shadow:0 0 8px #fff,0 0 15px #d9dce2;
+}
+.site-footer{
+  border-top:1px solid rgba(235,239,245,.7);
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.12),transparent 60%),
+    linear-gradient(110deg,#09291e,#741326 52%,#09291e);
+}
+/* Keep every decorative flourish away from essential copy and controls. */
 @media (max-width:720px){
-  .nav-links::after{display:none;}
-  .logo .name::before{font-size:10px;}
-  .filter-tabs::after{font-size:16px;letter-spacing:4px;}
-  .article-card .article-card-title::before{font-size:11px;}
+  .hero-inner::before{width:40px;height:62px;left:2%;top:-4px;}
+  .hero-inner::after{font-size:27px;right:3%;bottom:-5px;}
+  section:not(.hero):not(.subscribe-block)::after{right:9px;transform:scale(.72);transform-origin:top right;}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero-inner::before,section:not(.hero):not(.subscribe-block)::after,
+  .article-block::before{animation:none!important;}
 }
