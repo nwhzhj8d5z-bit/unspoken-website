@@ -168,9 +168,9 @@ function saveLetterBox_(data) {
   var letter = String(data.letter || "").trim();
   var deliveryDate = String(data.deliveryDate || "").trim();
   var timezone = String(data.timezone || "UTC").trim();
-  if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)) throw new Error("Please provide a valid email address.");
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new Error("Please provide a valid email address.");
   if (letter.length < 20 || letter.length > 20000) throw new Error("Letter length is outside the allowed range.");
-  if (!/^\\d{4}-\\d{2}-\\d{2}$/.test(deliveryDate)) throw new Error("Please choose a valid delivery date.");
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(deliveryDate)) throw new Error("Please choose a valid delivery date.");
   try { Utilities.formatDate(new Date(), timezone, "yyyy-MM-dd"); } catch (err) { timezone = "UTC"; }
   var today = Utilities.formatDate(new Date(), timezone, "yyyy-MM-dd");
   if (deliveryDate <= today) throw new Error("Delivery date must be in the future.");
@@ -182,7 +182,7 @@ function saveLetterBox_(data) {
     + '<p style="font:700 10px Arial,sans-serif;letter-spacing:3px;color:#8a2938;">UNSPOKEN · CHRISTMAS LETTER BOX</p>'
     + '<h1 style="font-size:27px;font-style:italic;font-weight:normal;">Your letter is sealed.</h1>'
     + '<p>It is scheduled to find you on <strong>' + when + '</strong>.</p>'
-    + '<p>Until then, it's yours. We won't publish it or add you to any mailing list.</p>'
+    + "<p>Until then, it's yours. We won't publish it or add you to any mailing list.</p>"
     + '<p style="font-size:12px;color:#89796e;">Keep this email as your scheduling confirmation.</p></div>';
   MailApp.sendEmail({to:email,subject:"Your letter has been sealed · Unspoken",htmlBody:html,name:"Unspoken"});
   return {id:id,deliveryDate:deliveryDate};
