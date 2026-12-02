@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Write a letter today. Choose when you'd like to receive it in the future. A private Christmas Letter Box by Unspoken.">
+<title>Christmas Letter Box — Unspoken</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="letterbox-body">
+<nav class="nav">
+  <a class="logo" href="index.html" aria-label="Unspoken home">
+    <p class="name">UNSPOKEN</p><div class="div"></div><p class="tag">ISSUE 01</p>
+  </a>
+  <div class="nav-links" id="navLinks">
+    <a href="articles.html">Articles</a><a href="about.html">About</a><a href="submit.html">Submit</a><a href="contact.html">Contact</a>
+  </div>
+  <a class="subscribe-btn" href="subscribe.html">Subscribe</a>
+  <button class="nav-mobile-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Menu">☰</button>
+</nav>
+
+<main class="letterbox-page">
+  <div class="letterbox-intro">
+    <p class="letterbox-kicker">A CHRISTMAS LETTER BOX · A PROJECT BY UNSPOKEN</p>
+    <div class="letterbox-rule"><span>✦</span></div>
+    <h1>Some letters are never sent.<br>Some memories deserve a place to stay.<br><em>Some things are easier to write than to say.</em></h1>
+    <p class="letterbox-lede">Write a letter to the person you are today. Choose a date in the future, and let it find its way back to you.</p>
+    <div class="letterbox-stamp" aria-hidden="true"><span>SEALED<br>WITH TIME</span></div>
+  </div>
+
+  <section class="letterbox-how">
+    <div class="letterbox-step"><span>01</span><div><h2>Write it down.</h2><p>A thought, a memory, a promise, a little update from the life you're living right now. It doesn't need to be polished.</p></div></div>
+    <div class="letterbox-step"><span>02</span><div><h2>Choose a future date.</h2><p>Your next birthday, next Christmas, or any date that means something to you.</p></div></div>
+    <div class="letterbox-step"><span>03</span><div><h2>Meet it again.</h2><p>We'll email your letter back to you on the date you chose. Your words, just as you left them.</p></div></div>
+  </section>
+
+  <section class="letterbox-form-section" id="write-letter">
+    <div class="letterbox-form-heading">
+      <p class="letterbox-kicker">A NOTE FOR YOUR FUTURE SELF</p>
+      <h2>Leave something here.</h2>
+      <p>Take your time. This letter is for you.</p>
+    </div>
+    <form id="letterbox-form" class="letterbox-form">
+      <div class="letterbox-field">
+        <label for="letter-email">Where should we send it?</label>
+        <input id="letter-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required>
+      </div>
+      <div class="letterbox-field">
+        <label for="letter-date">When should it find you?</label>
+        <input id="letter-date" name="deliveryDate" type="date" required>
+        <small>Choose any future date. We'll send it around 9 a.m. in your local time.</small>
+      </div>
+      <div class="letterbox-field">
+        <label for="letter-content">Your letter</label>
+        <textarea id="letter-content" name="letter" rows="12" maxlength="20000" placeholder="Dear future me,&#10;&#10;..." required></textarea>
+        <div class="letterbox-count"><span id="letter-count">0</span> / 20,000 characters</div>
+      </div>
+      <label class="letterbox-consent"><input type="checkbox" name="privacyConsent" required><span>I understand this letter will be stored privately until its delivery date. It will not be published or added to any mailing list.</span></label>
+      <button class="letterbox-send" type="submit"><span>Seal my letter</span><span aria-hidden="true">✧</span></button>
+      <p id="letterbox-status" class="letterbox-status" role="status" aria-live="polite"></p>
+    </form>
+    <p class="letterbox-privacy">Your letter is not a public submission. It will not appear on Unspoken, be sent to subscribers, or be used as newsletter content. We only use your email to deliver your letter and confirm its scheduling.</p>
+  </section>
+  <div class="letterbox-closing"><span>✦</span><p>Somewhere in the future, you'll be glad you wrote.</p><span>✦</span></div>
+</main>
+
+<footer class="site-footer">
+  <div class="fl"><span class="mini-logo">UNSPOKEN</span><span>© 2026 Unspoken Magazine</span></div>
+  <div class="social"><a href="https://www.instagram.com/unspoken_magazine/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://x.com/unspokenn_mag" target="_blank" rel="noopener noreferrer">Twitter / X</a><a href="contact.html">Contact Us</a></div>
+</footer>
+<script src="letter-box.js"></script>
+</body>
+</html>
