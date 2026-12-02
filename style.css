@@ -947,3 +947,83 @@ section.december-hub.december-hub .december-link:hover{
   background:rgba(255,255,255,.18) !important;
   border-color:#fff !important;
 }
+
+
+/* ===== DECEMBER EDITION COVER MOMENT ===== */
+/* A compact editorial cover plaque, designed in CSS to keep the page fast and cohesive. */
+.december-cover{
+  position:relative;
+  isolation:isolate;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+  width:min(100%,520px);
+  min-height:112px;
+  margin:0 auto 28px;
+  padding:18px 24px;
+  overflow:hidden;
+  border:1px solid rgba(232,236,243,.88);
+  outline:1px solid rgba(232,236,243,.24);
+  outline-offset:-6px;
+  background:
+    radial-gradient(circle at 50% 48%,rgba(255,255,255,.13),transparent 34%),
+    linear-gradient(112deg,#741326 0%,#9b2037 38%,#173f2c 100%);
+  box-shadow:0 8px 22px rgba(0,0,0,.22),inset 0 0 28px rgba(255,255,255,.08);
+}
+.december-cover::before,
+.december-cover::after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:145px;
+  height:145px;
+  border:1px solid rgba(225,231,240,.42);
+  border-radius:50%;
+  box-shadow:0 0 0 8px rgba(225,231,240,.06),0 0 0 17px rgba(225,231,240,.045);
+}
+.december-cover::before{left:-78px;top:-78px;}
+.december-cover::after{right:-78px;bottom:-78px;}
+.cover-kicker,.cover-year{
+  color:#f3edf0;
+  font:700 8px/1.3 Arial,sans-serif;
+  letter-spacing:3px;
+}
+.cover-month{
+  color:#fffdfb;
+  font:italic clamp(27px,5vw,39px)/1 Georgia,'Times New Roman',serif;
+  letter-spacing:1px;
+  text-shadow:0 2px 12px rgba(0,0,0,.25);
+}
+.cover-year{font-size:7px;letter-spacing:2.5px;}
+.cover-star{
+  position:absolute;
+  right:25px;
+  top:50%;
+  width:24px;
+  height:24px;
+  transform:translateY(-50%) rotate(45deg);
+  border:1px solid rgba(255,255,255,.8);
+  box-shadow:0 0 12px rgba(255,255,255,.55),inset 0 0 8px rgba(255,255,255,.2);
+}
+.cover-star::before,.cover-star::after{
+  content:"";
+  position:absolute;
+  background:rgba(255,255,255,.8);
+}
+.cover-star::before{width:1px;height:38px;left:11px;top:-8px;}
+.cover-star::after{height:1px;width:38px;top:11px;left:-8px;}
+.december-edition-line{
+  margin:-2px auto 17px;
+  color:#f2dfe4;
+  font:700 9px/1.4 Arial,sans-serif;
+  letter-spacing:3px;
+}
+@media(max-width:720px){
+  .december-cover{min-height:100px;margin-bottom:24px;padding:16px 44px;}
+  .cover-star{right:17px;width:18px;height:18px;}
+  .cover-star::before{height:30px;left:8px;top:-7px;}
+  .cover-star::after{width:30px;top:8px;left:-7px;}
+  .december-edition-line{font-size:8px;letter-spacing:2px;}
+}
