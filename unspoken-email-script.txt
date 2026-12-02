@@ -211,7 +211,7 @@ function sendDueLetterBoxLetters() {
       var localTime = Utilities.formatDate(now, timezone, "HH:mm");
       if (due > localToday || (due === localToday && localTime < "09:00")) continue;
       try {
-        var safeLetter = esc_(letter).replace(/\\n/g, "<br>");
+        var safeLetter = esc_(letter).replace(/\n/g, "<br>");
         var html = '<div style="max-width:600px;margin:0 auto;padding:30px 24px;background:#fffaf2;color:#49312d;font-family:Georgia,serif;line-height:1.8;">'
           + '<p style="font:700 10px Arial,sans-serif;letter-spacing:3px;color:#8a2938;">A LETTER FROM YOUR PAST SELF</p>'
           + '<h1 style="font-size:28px;font-style:italic;font-weight:normal;margin:0 0 24px;">It found its way back to you.</h1>'
