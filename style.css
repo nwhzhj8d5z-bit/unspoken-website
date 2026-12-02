@@ -639,3 +639,157 @@ section{
   .hero-inner::before{left:8px;top:6px;transform:none;width:30px;height:46px;opacity:.25;}
   .hero-inner::after{right:8px;top:auto;bottom:4px;transform:none;font-size:24px;opacity:.5;}
 }
+
+
+/* ===== TREE DISPLAY INSPIRED CHRISTMAS TAKEOVER ===== */
+/* Warm, bright and richly decorated, inspired by a traditional Christmas tree display. */
+html,body{background-color:#52785d;}
+body{
+  background-image:
+    radial-gradient(circle at 7% 18%,rgba(255,255,255,.95) 0 1px,transparent 2px),
+    radial-gradient(circle at 82% 28%,rgba(255,255,255,.9) 0 1px,transparent 2px),
+    radial-gradient(circle at 34% 76%,rgba(230,235,241,.9) 0 1px,transparent 2px),
+    radial-gradient(circle at 92% 88%,rgba(255,255,255,.9) 0 1px,transparent 2px);
+  background-size:130px 150px,170px 180px,190px 210px,220px 190px;
+}
+.nav{
+  background:linear-gradient(100deg,#173f2c,#24583b 48%,#173f2c);
+  border-bottom:3px solid #a51d35;
+  box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+.nav::before{
+  height:13px;
+  background:
+    radial-gradient(circle at 4% 50%,#fff 0 2px,transparent 4px),
+    radial-gradient(circle at 12% 50%,#e9edf2 0 2px,transparent 4px),
+    radial-gradient(circle at 20% 50%,#c12640 0 2px,transparent 4px),
+    radial-gradient(circle at 28% 50%,#fff 0 2px,transparent 4px),
+    radial-gradient(circle at 36% 50%,#e9edf2 0 2px,transparent 4px),
+    radial-gradient(circle at 44% 50%,#c12640 0 2px,transparent 4px),
+    radial-gradient(circle at 52% 50%,#fff 0 2px,transparent 4px),
+    radial-gradient(circle at 60% 50%,#e9edf2 0 2px,transparent 4px),
+    radial-gradient(circle at 68% 50%,#c12640 0 2px,transparent 4px),
+    radial-gradient(circle at 76% 50%,#fff 0 2px,transparent 4px),
+    radial-gradient(circle at 84% 50%,#e9edf2 0 2px,transparent 4px),
+    radial-gradient(circle at 92% 50%,#c12640 0 2px,transparent 4px);
+}
+section{
+  background:linear-gradient(145deg,#fffefa 0%,#f8f5ef 58%,#fff 100%);
+  border-color:#e5e1d9;
+  border-bottom:4px solid #a51d35;
+  box-shadow:0 8px 26px rgba(20,38,27,.2);
+}
+section:not(.hero):not(.subscribe-block){
+  background-image:
+    linear-gradient(90deg,transparent,#c8ced6 18%,#fff 35%,#aeb7c3 52%,#fff 70%,transparent 92%),
+    linear-gradient(145deg,#fffefa 0%,#f8f5ef 58%,#fff 100%);
+  background-size:100% 2px,100% 100%;
+  background-repeat:no-repeat;
+  background-position:top left,top left;
+}
+.section-label{color:#8f1830;}
+.featured-title,.article-card-title,.article-page-title,
+.about-wrap h1,.submit-wrap h1{color:#17251d;}
+.featured-desc,.about-wrap p,.submit-wrap > p,.article-body,.article-body p{color:#292929;}
+.article-date,.byline{color:#666;}
+.hero{
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 72% 50%,rgba(255,255,255,.2),transparent 38%),
+    linear-gradient(120deg,#9f1830 0%,#7f172a 48%,#17472f 100%);
+  border:2px solid #e4e7ed;
+  box-shadow:0 0 0 3px rgba(255,255,255,.18),0 0 28px rgba(255,255,255,.22),0 8px 28px rgba(0,0,0,.22);
+}
+.hero-inner{
+  padding:18px 170px 18px 30px;
+  min-height:245px;
+  display:flex;flex-direction:column;justify-content:center;
+}
+/* One decorative tree, placed safely to the right of all hero copy. */
+.hero-inner::before{
+  content:"";
+  position:absolute;right:28px;left:auto;top:50%;
+  width:126px;height:190px;transform:translateY(-50%);
+  clip-path:polygon(50% 0,57% 13%,54% 13%,66% 29%,61% 29%,76% 47%,69% 47%,88% 70%,67% 70%,67% 84%,58% 84%,58% 100%,42% 100%,42% 84%,33% 84%,33% 70%,12% 70%,31% 47%,24% 47%,39% 29%,34% 29%,46% 13%,43% 13%);
+  background:
+    radial-gradient(circle at 50% 7%,#fff 0 3px,transparent 4px),
+    radial-gradient(circle at 36% 25%,#fff8d9 0 2px,transparent 4px),
+    radial-gradient(circle at 63% 33%,#d8dde6 0 4px,transparent 6px),
+    radial-gradient(circle at 48% 43%,#c51e3b 0 5px,transparent 7px),
+    radial-gradient(circle at 31% 55%,#fff 0 2px,transparent 4px),
+    radial-gradient(circle at 69% 61%,#fff8d9 0 3px,transparent 5px),
+    radial-gradient(circle at 46% 72%,#d8dde6 0 4px,transparent 6px),
+    radial-gradient(circle at 61% 79%,#c51e3b 0 4px,transparent 6px),
+    repeating-linear-gradient(115deg,transparent 0 8px,rgba(255,255,255,.8) 9px 10px,transparent 11px 16px),
+    linear-gradient(135deg,#2b7048,#0b3825);
+  filter:drop-shadow(0 0 8px rgba(255,255,255,.75));
+  animation:tree-lights 2.4s ease-in-out infinite alternate;
+  pointer-events:none;z-index:1;
+}
+.hero-inner::after{
+  content:"✦";
+  position:absolute;right:79px;left:auto;top:12px;bottom:auto;
+  color:#fff;font-size:30px;line-height:1;
+  text-shadow:0 0 7px #fff,0 0 17px #fff,0 0 28px #dce5f2;
+  animation:star-pop 1.8s ease-in-out infinite alternate;
+  z-index:2;pointer-events:none;
+}
+.hero-inner > *{position:relative;z-index:3;}
+.hero h1{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 2px 15px rgba(0,0,0,.32);}
+.hero .eyebrow,.hero p{color:#fff;}
+/* Soft poinsettia-red and silver ornament details, like a dressed tree. */
+section:not(.hero):not(.subscribe-block)::after{
+  width:88px;height:50px;right:18px;top:0;
+  background:
+    linear-gradient(#b9c1cd,#b9c1cd) 13px 0/1px 11px no-repeat,
+    linear-gradient(#b9c1cd,#b9c1cd) 43px 0/1px 14px no-repeat,
+    linear-gradient(#b9c1cd,#b9c1cd) 73px 0/1px 9px no-repeat,
+    radial-gradient(circle at 13px 20px,#fff 0 6px,#c4cbd5 7px,#8f99a8 9px,transparent 10px),
+    radial-gradient(circle at 43px 25px,#c51e3b 0 8px,#8f1830 10px,transparent 11px),
+    radial-gradient(circle at 73px 18px,#fff 0 6px,#c4cbd5 7px,#8f99a8 9px,transparent 10px);
+  filter:drop-shadow(0 3px 4px rgba(0,0,0,.16));
+}
+.quote-box{
+  background:linear-gradient(145deg,#1c593a,#0e3927);
+  border:1px solid #dce1e8;
+  box-shadow:inset 0 0 28px rgba(255,255,255,.12),0 0 15px rgba(255,255,255,.15);
+}
+.subscribe-block{
+  background:
+    radial-gradient(circle at 12% 20%,rgba(255,255,255,.9) 0 1px,transparent 2px),
+    radial-gradient(circle at 83% 72%,rgba(255,255,255,.85) 0 1px,transparent 2px),
+    linear-gradient(125deg,#1c593a,#0e3927 55%,#8f1830);
+  background-size:90px 100px,130px 120px,100% 100%;
+  border:2px solid #dce1e8;
+}
+.subscribe-block h2,.subscribe-block .sub{color:#fff;}
+.related-block{background:linear-gradient(125deg,#1c593a,#0e3927);}
+.site-footer{
+  background:linear-gradient(110deg,#173f2c,#8f1830 52%,#173f2c);
+  border:1px solid #dce1e8;
+}
+/* Wrapped-present shapes at the base of the hero tree. */
+.hero .hero-inner{
+  background-image:
+    linear-gradient(#dce1e8,#dce1e8),
+    linear-gradient(#c51e3b,#c51e3b),
+    linear-gradient(90deg,transparent 46%,#fff 47% 53%,transparent 54%),
+    linear-gradient(transparent 42%,#fff 43% 51%,transparent 52%);
+  background-size:23px 2px,2px 23px,23px 23px,23px 23px;
+  background-position:right 37px bottom 12px,right 47px bottom 2px,right 37px bottom 2px,right 37px bottom 2px;
+  background-repeat:no-repeat;
+}
+@keyframes tree-lights{
+  0%{filter:brightness(.95) drop-shadow(0 0 5px rgba(255,255,255,.5));}
+  50%{filter:brightness(1.22) drop-shadow(0 0 12px rgba(255,255,255,.9));}
+  100%{filter:brightness(1.05) drop-shadow(0 0 7px rgba(255,255,255,.7));}
+}
+@media (max-width:720px){
+  .hero-inner{padding:28px 20px 120px;min-height:330px;}
+  .hero-inner::before{right:50%;top:auto;bottom:10px;left:auto;width:76px;height:112px;transform:translateX(50%);}
+  .hero-inner::after{right:calc(50% - 8px);top:auto;bottom:122px;font-size:23px;}
+  .hero .hero-inner{background:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero-inner::before,.hero-inner::after{animation:none!important;}
+}
