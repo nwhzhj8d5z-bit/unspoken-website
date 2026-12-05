@@ -7,7 +7,9 @@ var ARTICLES = [
     "tag": "Mind & Self",
     "tagColor": "green",
     "teaser": "A December reflection on loving the season while making room for everything it asks of us.",
-    "quote": "You can love December with your whole heart and still arrive at it with nothing left."
+    "quote": "You can love December with your whole heart and still arrive at it with nothing left.",
+    "image": window.UNSPOKEN_DECEMBER_COVER,
+    "imageAlt": "Two people making snow angels beneath a warm streetlamp on a snow-covered street at night."
   },
   {
     "slug": "the-waiting-room",
