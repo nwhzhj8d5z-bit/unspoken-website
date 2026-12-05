@@ -1,5 +1,15 @@
 var ARTICLES = [
   {
+    "slug": "why-december-feels-heavy",
+    "url": "article-why-december-feels-heavy.html",
+    "title": "Why December Feels Heavy",
+    "author": "Mariam Eltelemy",
+    "tag": "Mind & Self",
+    "tagColor": "green",
+    "teaser": "A December reflection on loving the season while making room for everything it asks of us.",
+    "quote": "You can love December with your whole heart and still arrive at it with nothing left."
+  },
+  {
     "slug": "the-waiting-room",
     "url": "article-the-waiting-room.html",
     "title": "The Waiting Room",
