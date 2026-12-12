@@ -22,10 +22,12 @@
 
   function featured(a) {
     var right;
-    if (a.quote) {
+    if (a.image) {
+      right = '<a class="featured-img" href="' + esc(a.url) + '"><img src="' + esc(a.image) + '" alt="' + esc(a.imageAlt || a.title) + '"></a>';
+    } else if (a.quote) {
       right = '<a class="quote-box ' + esc(a.tagColor || "") + '" href="' + esc(a.url) + '"><p>\u201c' + esc(a.quote) + '\u201d</p></a>';
     } else {
-      right = '<a class="featured-img" href="' + esc(a.url) + '">' + (a.image ? '<img src="' + esc(a.image) + '" alt="' + esc(a.imageAlt || a.title) + '">' : '') + '</a>';
+      right = '<a class="featured-img" href="' + esc(a.url) + '"></a>';
     }
     return '<p class="section-label">Latest Article</p><div class="featured-grid"><div>' +
       '<p class="cat-tag ' + catClass(a.tagColor) + '">' + esc(a.tag) + '</p>' +
