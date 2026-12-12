@@ -1141,3 +1141,8 @@ section.december-hub.december-hub .december-link:hover{
   .december-quicklinks .december-link strong{font-size:14px;}
   .december-quicklinks .december-link span{font-size:8px;letter-spacing:1px;}
 }
+
+
+/* Keep article thumbnails true to the original photograph. */
+.article-block img,.related-card .article-block img{filter:none!important;opacity:1!important;mix-blend-mode:normal!important;}
+.article-block::after,.article-block::before{content:none!important;display:none!important;}
