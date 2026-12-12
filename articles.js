@@ -1,5 +1,15 @@
 var ARTICLES = [
   {
+    "slug": "the-people-we-miss-in-december",
+    "url": "article-the-people-we-miss-in-december.html",
+    "title": "The People We Miss in December",
+    "author": "Mariam Eltelemy",
+    "tag": "Time & Milestones",
+    "tagColor": "green",
+    "teaser": "On the people, places and versions of life we miss most when December brings old memories back.",
+    "quote": "Some people leave quietly, and December is when we hear it."
+  },
+  {
     "slug": "why-december-feels-heavy",
     "url": "article-why-december-feels-heavy.html",
     "title": "Why December Feels Heavy",
