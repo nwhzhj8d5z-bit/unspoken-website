@@ -7,7 +7,9 @@ var ARTICLES = [
     "tag": "Time & Milestones",
     "tagColor": "green",
     "teaser": "On the people, places and versions of life we miss most when December brings old memories back.",
-    "quote": "Some people leave quietly, and December is when we hear it."
+    "quote": "Some people leave quietly, and December is when we hear it.",
+    "image": "images/december-people-miss.jpg",
+    "imageAlt": "A quiet figure standing beside a softly lit Christmas tree, seen from a dark hallway."
   },
   {
     "slug": "why-december-feels-heavy",
