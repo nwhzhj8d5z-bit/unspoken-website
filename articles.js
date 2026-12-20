@@ -1,5 +1,17 @@
 var ARTICLES = [
   {
+    "slug": "growing-up-and-losing-the-magic",
+    "url": "article-growing-up-and-losing-the-magic.html",
+    "title": "Growing Up and Losing the Magic",
+    "author": "Mariam Eltelemy",
+    "tag": "Mind & Self",
+    "tagColor": "green",
+    "teaser": "Did the magic disappear when we grew up, or did we simply become the people responsible for creating it?",
+    "quote": "The magic didn't leave. We just grew old enough to understand who was making it.",
+    "image": "images/growing-up-magic-cover.svg",
+    "imageAlt": "An illustrated, softly lit window beside a winter-green branch, with the words the magic we make."
+  },
+  {
     "slug": "the-people-we-miss-in-december",
     "url": "article-the-people-we-miss-in-december.html",
     "title": "The People We Miss in December",
