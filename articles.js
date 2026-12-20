@@ -8,8 +8,8 @@ var ARTICLES = [
     "tagColor": "green",
     "teaser": "Did the magic disappear when we grew up, or did we simply become the people responsible for creating it?",
     "quote": "The magic didn't leave. We just grew old enough to understand who was making it.",
-    "image": "images/growing-up-magic-cover.svg",
-    "imageAlt": "An illustrated, softly lit window beside a winter-green branch, with the words the magic we make."
+    "image": "images/growing-up-magic-cover.jpg",
+    "imageAlt": "A childhood Christmas tree surrounded by toys and presents in a warmly lit living room."
   },
   {
     "slug": "the-people-we-miss-in-december",
